@@ -6,7 +6,7 @@ export default function Home() {
           포트폴리오 앱에 오신 것을 환영합니다!
         </h1>
         <div className="text-center">
-          <p className="text-lg mb-4">
+          <p className="text-lg mb-4 text-yellow-400">
             Next.js, TypeScript, Tailwind CSS로 구축된 포트폴리오 웹사이트입니다.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
