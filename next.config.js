@@ -12,10 +12,10 @@ const nextConfig = {
     formats: ['image/webp', 'image/avif'],
   },
   
-  // 실험적 기능
-  experimental: {
-    optimizeCss: true,
-  }
+  // 실험적 기능 (필요시 활성화)
+  // experimental: {
+  //   optimizeCss: true,
+  // }
 }
 
 module.exports = nextConfig
